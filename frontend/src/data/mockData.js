@@ -5,7 +5,7 @@ export const personalInfo = {
   title: "CSE Student @GLA University",
   headline: "Full-stack Developer || Python Developer || Java Developer",
   tagline: "Building scalable web applications with modern technologies",
-  profileImage: "https://drive.google.com/uc?export=view&id=1-4ocsLod3E-UXRN-wReiK7V6ttxXWs0D",
+  profileImage: "https://ui-avatars.com/api/?name=Arpan+Jain&size=400&background=06b6d4&color=fff&bold=true",
   resumeLink: "https://drive.google.com/uc?export=download&id=1qlM6o0UNrVfNpi_F32WFw4-xgbeFpN1t",
   email: "arpanjain@example.com",
   phone: "+91 XXXXX XXXXX",
