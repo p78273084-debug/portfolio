@@ -78,9 +78,6 @@ const Certificates = () => {
                   src={selectedCert?.image}
                   alt={selectedCert?.name}
                   className="w-full h-auto"
-                  onError={(e) => {
-                    e.target.src = 'https://via.placeholder.com/800x600?text=Certificate';
-                  }}
                 />
               </div>
             </div>
