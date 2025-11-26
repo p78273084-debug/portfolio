@@ -115,7 +115,7 @@ export const achievements = [
     organization: "Google Cloud",
     date: "2025",
     description: "Achieved Legend Tier in Google Cloud Skills Boost Arcade with 434 hands-on labs, 72 courses, 81 quizzes, and 31 games completed.",
-    image: "https://media.licdn.com/dms/image/v2/D5622AQGcKh12BJTg0A/feedshare-shrink_2048_1536/B56Znx1QvBJsAw-/0/1760698952883",
+    image: "/certificates/google cloud swag tier legend prize counter.jpeg",
     highlights: [
       "434 Hands-on Labs Completed",
       "72 Courses Finished",
@@ -129,7 +129,7 @@ export const achievements = [
     organization: "GirlScript Foundation",
     date: "2025",
     description: "Selected as Campus Ambassador for GirlScript Summer of Code 2025. Promoting open-source awareness and mentoring students.",
-    image: "https://media.licdn.com/dms/image/v2/D5622AQGVyfw3bUlO0g/feedshare-shrink_800/B56Ze.3SkUHoAk-/0/1751253860700",
+    image: "/certificates/campus ambasaddor at GSSoC 25.jpeg",
     highlights: [
       "Campus Ambassador",
       "Open Source Mentorship",
